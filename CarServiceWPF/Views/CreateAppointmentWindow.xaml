@@ -1,0 +1,86 @@
+﻿<Window x:Class="CarServiceWPF.Views.CreateAppointmentWindow"
+        xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        Title="AutoPro - Запись на услугу" Height="600" Width="500"
+        WindowStartupLocation="CenterScreen" ResizeMode="NoResize"
+        Background="White">
+
+    <ScrollViewer VerticalScrollBarVisibility="Auto">
+        <StackPanel Margin="25">
+            <!-- Header -->
+            <StackPanel Margin="0,0,0,25">
+                <TextBlock Text="📅 Запись на услугу" 
+                          FontSize="24" FontWeight="Bold" 
+                          Foreground="#1E293B" HorizontalAlignment="Center"/>
+                <TextBlock Text="Выберите услугу и удобное время" 
+                          FontSize="14" Foreground="#64748B" 
+                          HorizontalAlignment="Center" Margin="0,8,0,0"/>
+            </StackPanel>
+
+            <!-- Выбор услуги -->
+            <TextBlock Text="Услуга *" FontWeight="SemiBold" Margin="0,0,0,8"/>
+            <ComboBox x:Name="cmbServices" DisplayMemberPath="Name" 
+                     FontSize="14" Height="40" Margin="0,0,0,20"
+                     SelectionChanged="CmbServices_SelectionChanged"/>
+
+            <!-- Информация о выбранной услуге -->
+            <Border x:Name="serviceInfoBorder" Background="#F0F9FF" CornerRadius="8" 
+                   Padding="15" Margin="0,0,0,20" Visibility="Collapsed">
+                <StackPanel>
+                    <TextBlock x:Name="txtServiceName" FontWeight="SemiBold" 
+                              Foreground="#0369A1" Margin="0,0,0,5"/>
+                    <TextBlock x:Name="txtServiceDescription" Foreground="#64748B" 
+                              TextWrapping="Wrap" FontSize="12" Margin="0,0,0,5"/>
+                    <TextBlock x:Name="txtServicePrice" FontWeight="SemiBold" 
+                              Foreground="#1E293B"/>
+                </StackPanel>
+            </Border>
+
+            <!-- Дата и время -->
+            <TextBlock Text="Дата и время *" FontWeight="SemiBold" Margin="0,0,0,8"/>
+            <DatePicker x:Name="dpDate" FontSize="14" Height="40" Margin="0,0,0,20"/>
+
+            <TextBlock Text="Время *" FontWeight="SemiBold" Margin="0,0,0,8"/>
+            <ComboBox x:Name="cmbTime" FontSize="14" Height="40" Margin="0,0,0,20">
+                <ComboBoxItem Content="09:00"/>
+                <ComboBoxItem Content="10:00"/>
+                <ComboBoxItem Content="11:00"/>
+                <ComboBoxItem Content="12:00"/>
+                <ComboBoxItem Content="13:00"/>
+                <ComboBoxItem Content="14:00"/>
+                <ComboBoxItem Content="15:00"/>
+                <ComboBoxItem Content="16:00"/>
+                <ComboBoxItem Content="17:00"/>
+            </ComboBox>
+
+            <!-- Данные автомобиля -->
+            <TextBlock Text="Марка автомобиля *" FontWeight="SemiBold" Margin="0,0,0,8"/>
+            <TextBox x:Name="txtCarModel" FontSize="14" Height="35" Margin="0,0,0,15"/>
+
+            <TextBlock Text="Госномер *" FontWeight="SemiBold" Margin="0,0,0,8"/>
+            <TextBox x:Name="txtCarNumber" FontSize="14" Height="35" Margin="0,0,0,15"
+                    Text="А123БВ777"/>
+
+            <!-- Дополнительная информация -->
+            <TextBlock Text="Комментарий" FontWeight="SemiBold" Margin="0,0,0,8"/>
+            <TextBox x:Name="txtNotes" FontSize="14" Height="60" 
+                    TextWrapping="Wrap" AcceptsReturn="True"
+                    VerticalScrollBarVisibility="Auto" Margin="0,0,0,25"/>
+
+            <!-- Кнопки -->
+            <Button Content="✅ Записаться" 
+                    Height="50" FontSize="16"
+                    Click="BtnCreateAppointment_Click"/>
+
+            <Button Content="❌ Отмена" 
+                    Height="40" FontSize="14" Background="Transparent" 
+                    Foreground="#64748B" BorderThickness="0"
+                    Click="BtnCancel_Click" Margin="0,10,0,0"/>
+
+            <TextBlock x:Name="txtError" Foreground="#EF4444" 
+                      TextWrapping="Wrap" Margin="0,15,0,0"
+                      HorizontalAlignment="Center" TextAlignment="Center"
+                      Visibility="Collapsed"/>
+        </StackPanel>
+    </ScrollViewer>
+</Window>

@@ -1,0 +1,68 @@
+﻿<Window x:Class="CarServiceWPF.Views.UserEditWindow"
+        xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        Title="Добавление пользователя" Height="500" Width="400"
+        WindowStartupLocation="CenterScreen" ResizeMode="NoResize"
+        Background="White">
+
+    <ScrollViewer VerticalScrollBarVisibility="Auto">
+        <StackPanel Margin="25">
+            <TextBlock Text="👤 Добавление пользователя"
+                       FontSize="18" FontWeight="Bold"
+                       Foreground="#1E293B" Margin="0,0,0,20"
+                       HorizontalAlignment="Center"/>
+
+            <!-- Фамилия -->
+            <TextBlock Text="Фамилия *" FontWeight="SemiBold" Margin="0,0,0,5"/>
+            <TextBox x:Name="txtLastName" FontSize="14" Height="35" Margin="0,0,0,15"/>
+
+            <!-- Имя -->
+            <TextBlock Text="Имя *" FontWeight="SemiBold" Margin="0,0,0,5"/>
+            <TextBox x:Name="txtFirstName" FontSize="14" Height="35" Margin="0,0,0,15"/>
+
+            <!-- Отчество -->
+            <TextBlock Text="Отчество" FontWeight="SemiBold" Margin="0,0,0,5"/>
+            <TextBox x:Name="txtMiddleName" FontSize="14" Height="35" Margin="0,0,0,15"/>
+
+            <!-- Телефон -->
+            <TextBlock Text="Телефон" FontWeight="SemiBold" Margin="0,0,0,5"/>
+            <TextBox x:Name="txtPhone" FontSize="14" Height="35" Margin="0,0,0,15"/>
+
+            <!-- Email -->
+            <TextBlock Text="Email *" FontWeight="SemiBold" Margin="0,0,0,5"/>
+            <TextBox x:Name="txtEmail" FontSize="14" Height="35" Margin="0,0,0,15"/>
+
+            <!-- Логин -->
+            <TextBlock Text="Логин *" FontWeight="SemiBold" Margin="0,0,0,5"/>
+            <TextBox x:Name="txtUsername" FontSize="14" Height="35" Margin="0,0,0,15"/>
+
+            <!-- Пароль -->
+            <TextBlock Text="Пароль *" FontWeight="SemiBold" Margin="0,0,0,5"/>
+            <PasswordBox x:Name="txtPassword" FontSize="14" Height="35" Margin="0,0,0,15"/>
+
+            <!-- Роль -->
+            <TextBlock Text="Роль *" FontWeight="SemiBold" Margin="0,0,0,5"/>
+            <ComboBox x:Name="cmbRole" FontSize="14" Height="35" Margin="0,0,0,25">
+                <ComboBoxItem Content="Client"/>
+                <ComboBoxItem Content="Worker"/>
+                <ComboBoxItem Content="Admin"/>
+            </ComboBox>
+
+            <!-- Кнопки -->
+            <StackPanel Orientation="Horizontal" HorizontalAlignment="Center">
+                <Button Content="💾 Сохранить"
+                        Padding="20,10" FontSize="14"
+                        Click="BtnSave_Click"/>
+                <Button Content="❌ Отмена"
+                        Padding="20,10" FontSize="14"
+                        Background="Transparent" Foreground="#64748B"
+                        Margin="15,0,0,0" Click="BtnCancel_Click"/>
+            </StackPanel>
+
+            <TextBlock x:Name="txtError" Foreground="#EF4444"
+                       TextWrapping="Wrap" Margin="0,15,0,0"
+                       HorizontalAlignment="Center" TextAlignment="Center"
+                       Visibility="Collapsed"/>
+        </StackPanel>
+    </ScrollViewer>
+</Window>

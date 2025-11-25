@@ -1,0 +1,14 @@
+﻿<Window x:Class="CarServiceWPF.MainWindow"
+        xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        Title="Автомастерская - Главное окно" Height="450" Width="800"
+        WindowStartupLocation="CenterScreen">
+    <Grid>
+        <TextBlock Text="Главное окно автомастерской" 
+                   FontSize="24" FontWeight="Bold"
+                   HorizontalAlignment="Center" VerticalAlignment="Center"/>
+        <Button Content="Выйти" Width="100" Height="30" 
+                HorizontalAlignment="Right" VerticalAlignment="Bottom"
+                Margin="20" Click="BtnExit_Click"/>
+    </Grid>
+</Window>
