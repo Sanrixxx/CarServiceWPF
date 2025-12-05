@@ -62,7 +62,7 @@
                             <StackPanel>
                                 <TextBlock Text="🎉 Добро пожаловать!"
                                            FontSize="22" FontWeight="Bold"
-                                           Foreground="#6B21A8" Margin="0,0,0,10"/>
+                                            Margin="0,0,0,10"/>
                                 <TextBlock Text="AutoPro - это премиум сервис для вашего автомобиля. Мы предлагаем качественное обслуживание и профессиональный подход к каждому клиенту."
                                            Foreground="#64748B" FontSize="14"
                                            TextWrapping="Wrap" LineHeight="20"/>
@@ -78,18 +78,22 @@
                             <Button x:Name="btnCreateAppointment"
                                     Padding="25,15" FontSize="14"
                                     Margin="0,0,15,15"
+                                    Background="#7C3AED"
                                     Click="BtnCreateAppointment_Click">
+                                
                                 <TextBlock Text="📅 Записаться на сервис"/>
                             </Button>
                             <Button x:Name="btnShowAppointments"
                                     Padding="25,15" FontSize="14"
                                     Margin="0,0,15,15"
+                                    Background="#7C3AED"
                                     Click="BtnShowAppointments_Click">
                                 <TextBlock Text="📋 Мои записи"/>
                             </Button>
                             <Button x:Name="btnShowServices"
                                     Padding="25,15" FontSize="14"
                                     Margin="0,0,15,15"
+                                    Background="#7C3AED"
                                     Click="BtnShowServices_Click">
                                 <TextBlock Text="🛠️ Услуги"/>
                             </Button>
@@ -214,10 +218,12 @@
                     <Border Grid.Row="0" Background="#F8FAFC" Padding="15" Margin="10">
                         <StackPanel Orientation="Horizontal">
                             <Button x:Name="btnRefreshAppointments" Padding="12,8"
+                                    Background="#7C3AED"
                                     Click="BtnRefreshAppointments_Click">
                                 <TextBlock Text="🔄 Обновить"/>
                             </Button>
                             <Button x:Name="btnNewAppointment" Padding="12,8" Margin="10,0,0,0"
+                                    Background="#7C3AED"
                                     Click="BtnCreateAppointment_Click">
                                 <TextBlock Text="📅 Новая запись"/>
                             </Button>
@@ -299,6 +305,7 @@
                                                TextAlignment="Center"/>
                                     <Button x:Name="btnCreateFirstAppointment"
                                             Padding="15,10" Margin="0,15,0,0"
+                                            Background="#7C3AED"
                                             Click="BtnCreateAppointment_Click">
                                         <TextBlock Text="📅 Создать первую запись"/>
                                     </Button>
@@ -358,6 +365,7 @@
                                                 <Button Padding="10,6" FontSize="11"
                                                         Margin="0,5,0,0"
                                                         Tag="{Binding Id}"
+                                                        Background="#7C3AED"
                                                         Click="BtnBookService_Click">
                                                     <TextBlock Text="📅 Записаться"/>
                                                 </Button>

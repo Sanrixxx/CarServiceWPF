@@ -60,7 +60,7 @@ namespace CarServiceWPF.Database
                     InsertDefaultData(connection);
                 }
 
-                MessageBox.Show("База данных AutoMaster готова к работе в SQL Server!", "Успех");
+                
             }
             catch (Exception ex)
             {

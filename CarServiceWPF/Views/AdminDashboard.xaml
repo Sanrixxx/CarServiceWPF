@@ -11,7 +11,7 @@
         </Grid.RowDefinitions>
 
         <!-- Header -->
-        <Border Grid.Row="0" Background="#FF4169E1" Padding="20">
+        <Border Grid.Row="0" Background="#7C3AED" Padding="20">
             <Grid>
                 <Grid.ColumnDefinitions>
                     <ColumnDefinition Width="Auto"/>
@@ -101,18 +101,21 @@
                     </Grid.RowDefinitions>
 
                     <StackPanel Grid.Row="0" Orientation="Horizontal" Margin="20">
-                        <Button x:Name="btnAddService" Padding="15,10" Click="BtnAddService_Click">
+                        <Button x:Name="btnAddService" Padding="15,10" Background="#7C3AED" Click="BtnAddService_Click">
                             <TextBlock Text="➕ Добавить услугу"/>
                         </Button>
                         <Button x:Name="btnEditService" Padding="15,10" Margin="10,0,0,0"
+                                Background="#7C3AED"
                                 Click="BtnEditService_Click">
                             <TextBlock Text="✏️ Редактировать"/>
                         </Button>
                         <Button x:Name="btnDeleteService" Padding="15,10" Margin="10,0,0,0"
+                                Background="#7C3AED"
                                 Click="BtnDeleteService_Click">
                             <TextBlock Text="🗑️ Удалить"/>
                         </Button>
                         <Button x:Name="btnRefreshServices" Padding="15,10" Margin="10,0,0,0"
+                                Background="#7C3AED"
                                 Click="BtnRefreshServices_Click">
                             <TextBlock Text="🔄 Обновить"/>
                         </Button>
@@ -141,14 +144,16 @@
                     </Grid.RowDefinitions>
 
                     <StackPanel Grid.Row="0" Orientation="Horizontal" Margin="20">
-                        <Button x:Name="btnAddUser" Padding="15,10" Click="BtnAddUser_Click">
+                        <Button x:Name="btnAddUser" Padding="15,10" Background="#7C3AED" Click="BtnAddUser_Click">
                             <TextBlock Text="➕ Добавить пользователя"/>
                         </Button>
                         <Button x:Name="btnDeleteUser" Padding="15,10" Margin="10,0,0,0"
+                                Background="#7C3AED"
                                 Click="BtnDeleteUser_Click">
                             <TextBlock Text="🗑️ Удалить"/>
                         </Button>
                         <Button x:Name="btnRefreshUsers" Padding="15,10" Margin="10,0,0,0"
+                                Background="#7C3AED"
                                 Click="BtnRefreshUsers_Click">
                             <TextBlock Text="🔄 Обновить"/>
                         </Button>

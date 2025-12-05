@@ -88,17 +88,11 @@
     <Compile Include="Models\RegisterModel.cs" />
     <Compile Include="Models\Service.cs" />
     <Compile Include="Models\User.cs" />
-    <Compile Include="Models\Worker.cs" />
-    <Compile Include="Utilities\Constants.cs" />
-    <Compile Include="Utilities\PasswordHasher.cs" />
     <Compile Include="ViewModels\DashboardViewModel.cs" />
     <Compile Include="ViewModels\LoginViewModel.cs" />
     <Compile Include="ViewModels\MainViewModel.cs" />
     <Compile Include="Views\AdminDashboard.xaml.cs">
       <DependentUpon>AdminDashboard.xaml</DependentUpon>
-    </Compile>
-    <Compile Include="Views\AppointmentsWindow.xaml.cs">
-      <DependentUpon>AppointmentsWindow.xaml</DependentUpon>
     </Compile>
     <Compile Include="Views\ClientDashboard.xaml.cs">
       <DependentUpon>ClientDashboard.xaml</DependentUpon>
@@ -115,17 +109,8 @@
     <Compile Include="Views\ServiceEditWindow.xaml.cs">
       <DependentUpon>ServiceEditWindow.xaml</DependentUpon>
     </Compile>
-    <Compile Include="Views\ServicesWindow.xaml.cs">
-      <DependentUpon>ServicesWindow.xaml</DependentUpon>
-    </Compile>
     <Compile Include="Views\UserEditWindow.xaml.cs">
       <DependentUpon>UserEditWindow.xaml</DependentUpon>
-    </Compile>
-    <Compile Include="Views\UsersWindow.xaml.cs">
-      <DependentUpon>UsersWindow.xaml</DependentUpon>
-    </Compile>
-    <Compile Include="Views\WorkerDashboard.xaml.cs">
-      <DependentUpon>WorkerDashboard.xaml</DependentUpon>
     </Compile>
     <Page Include="MainWindow.xaml">
       <Generator>MSBuild:Compile</Generator>
@@ -140,10 +125,6 @@
       <SubType>Code</SubType>
     </Compile>
     <Page Include="Views\AdminDashboard.xaml">
-      <SubType>Designer</SubType>
-      <Generator>MSBuild:Compile</Generator>
-    </Page>
-    <Page Include="Views\AppointmentsWindow.xaml">
       <SubType>Designer</SubType>
       <Generator>MSBuild:Compile</Generator>
     </Page>
@@ -167,19 +148,7 @@
       <SubType>Designer</SubType>
       <Generator>MSBuild:Compile</Generator>
     </Page>
-    <Page Include="Views\ServicesWindow.xaml">
-      <SubType>Designer</SubType>
-      <Generator>MSBuild:Compile</Generator>
-    </Page>
     <Page Include="Views\UserEditWindow.xaml">
-      <SubType>Designer</SubType>
-      <Generator>MSBuild:Compile</Generator>
-    </Page>
-    <Page Include="Views\UsersWindow.xaml">
-      <SubType>Designer</SubType>
-      <Generator>MSBuild:Compile</Generator>
-    </Page>
-    <Page Include="Views\WorkerDashboard.xaml">
       <SubType>Designer</SubType>
       <Generator>MSBuild:Compile</Generator>
     </Page>

@@ -12,7 +12,7 @@
         </Grid.RowDefinitions>
 
         <!-- Header -->
-        <Border Grid.Row="0" Background="#FF4169E1" Padding="20">
+        <Border Grid.Row="0" Background="#7C3AED" Padding="20">
             <StackPanel>
                 <TextBlock Text="🚗 AutoPro" 
                           FontSize="28" FontWeight="Bold" 
@@ -34,7 +34,7 @@
             <Border CornerRadius="10" Background="#F8FAFC" Padding="15" Margin="0,0,0,20">
                 <StackPanel>
                     <TextBlock Text="Логин" FontWeight="SemiBold" Margin="0,0,0,5"/>
-                    <TextBox x:Name="txtUsername" FontSize="14" Text="admin"/>
+                    <TextBox x:Name="txtUsername" FontSize="14" Tag="Введите логин"/>
                 </StackPanel>
             </Border>
 
@@ -42,14 +42,16 @@
             <Border CornerRadius="10" Background="#F8FAFC" Padding="15" Margin="0,0,0,30">
                 <StackPanel>
                     <TextBlock Text="Пароль" FontWeight="SemiBold" Margin="0,0,0,5"/>
-                    <PasswordBox x:Name="txtPassword" FontSize="14" Password="admin123"/>
+                    <PasswordBox x:Name="txtPassword" FontSize="14" Tag ="Введите пароль" />
+                    
                 </StackPanel>
             </Border>
 
             <!-- Кнопка входа -->
             <Button Content="Войти в систему" 
                     Height="50" FontSize="16"
-                    Click="BtnLogin_Click"/>
+                    Click="BtnLogin_Click"
+                    Background="#7C3AED"/>
 
             <!-- Кнопка регистрации -->
             <Button Content="📝 Создать новый аккаунт" 
@@ -63,20 +65,6 @@
                       HorizontalAlignment="Center" TextAlignment="Center"
                       Visibility="Collapsed"/>
 
-            <!-- Demo Accounts -->
-            <Border CornerRadius="8" Background="#F0F9FF" Padding="15" Margin="0,30,0,0">
-                <StackPanel>
-                    <TextBlock Text="Тестовые аккаунты:" 
-                              FontWeight="SemiBold" Foreground="#0369A1" 
-                              Margin="0,0,0,10"/>
-                    <TextBlock Text="👑 Админ: admin / admin123" 
-                              Foreground="#64748B" FontSize="12"/>
-                    <TextBlock Text="🔧 Механик: mechanic / mech123" 
-                              Foreground="#64748B" FontSize="12"/>
-                    <TextBlock Text="👤 Клиент: client / client123" 
-                              Foreground="#64748B" FontSize="12"/>
-                </StackPanel>
-            </Border>
         </StackPanel>
     </Grid>
 </Window>
