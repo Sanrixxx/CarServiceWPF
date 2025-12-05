@@ -19,7 +19,7 @@ namespace CarServiceWPF.Views
 
             if (string.IsNullOrEmpty(username) || string.IsNullOrEmpty(password))
             {
-                ShowError("⚠️ Пожалуйста, заполните все поля");
+                MessageBox.Show("⚠️ Пожалуйста, заполните все поля");
                 return;
             }
 
@@ -32,7 +32,7 @@ namespace CarServiceWPF.Views
             }
             else
             {
-                ShowError("❌ Неверное имя пользователя или пароль");
+                MessageBox.Show("❌ Неверное имя пользователя или пароль");
             }
         }
 
@@ -56,21 +56,12 @@ namespace CarServiceWPF.Views
             Window dashboard;
             if (user.Role == "Admin")
                 dashboard = new AdminDashboard(user);
-            else if (user.Role == "Worker")
-                dashboard = new WorkerDashboard(user);
             else
                 dashboard = new ClientDashboard(user);
 
             // Показываем новое окно и закрываем текущее
             dashboard.Show();
             this.Close();
-        }
-
-        private void ShowError(string message)
-        {
-            txtError.Text = message;
-            txtError.Foreground = System.Windows.Media.Brushes.Red;
-            txtError.Visibility = Visibility.Visible;
         }
 
         private void ShowSuccess(string message)
